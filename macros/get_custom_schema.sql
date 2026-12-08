@@ -10,7 +10,7 @@
                 {{ exceptions.raise_compiler_error("Missing `schema` config on dbt " ~ node.resource_type ~ " named: " ~ node.package_name ~ "." ~ node.name) }}
         {%- endif -%}
     {%- else -%}
-        {{- custom_schema_name | trim -}}{% endif -%}
+        {{- custom_schema_name | trim -}}
     {%- endif -%}
-    
+
 {%- endmacro %}
